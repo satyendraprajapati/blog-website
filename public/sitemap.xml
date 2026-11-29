@@ -487,6 +487,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/building-a-one-slide-executive-summary-that-stakeholders-can-read-without-opening-the-full-deck</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/building-a-pivottable-from-multiple-consolidation-ranges-in-excel-without-power-query</loc>
     <lastmod>2026-11-23</lastmod>
     <priority>0.7</priority>
@@ -1182,6 +1187,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-find-and-replace-wildcards-formats-and-searching-inside-formulas</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-formulatext-function-documenting-formulas-next-to-the-cells-that-use-them</loc>
     <lastmod>2026-11-20</lastmod>
     <priority>0.7</priority>
@@ -1432,6 +1442,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/http-status-codes-explained-for-data-analysts-what-200-404-and-429-actually-mean</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/icon-arrays-and-simple-tables-instead-of-charts-for-small-data-sets-in-powerpoint</loc>
     <lastmod>2026-07-26</lastmod>
     <priority>0.7</priority>
@@ -1669,6 +1684,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-deployment-pipelines-moving-a-report-from-dev-to-test-to-production</loc>
     <lastmod>2026-08-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-desktop-vs-power-bi-service-what-each-one-actually-does</loc>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

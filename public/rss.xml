@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Building a One-Slide Executive Summary That Stakeholders Can Read Without Opening the Full Deck</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/building-a-one-slide-executive-summary-that-stakeholders-can-read-without-opening-the-full-deck</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/building-a-one-slide-executive-summary-that-stakeholders-can-read-without-opening-the-full-deck</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>A practical layout for the single slide that busy stakeholders will actually read, even if they skip the other thirty.</description>
+  </item>
+  <item>
+    <title>Excel&apos;s Find &amp; Replace: Wildcards, Formats, and Searching Inside Formulas</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-find-and-replace-wildcards-formats-and-searching-inside-formulas</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-find-and-replace-wildcards-formats-and-searching-inside-formulas</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Find &amp; Replace does far more than swap one word for another once you turn on wildcards, formatting search, and formula scanning.</description>
+  </item>
+  <item>
+    <title>HTTP Status Codes Explained for Data Analysts: What 200, 404, and 429 Actually Mean</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/http-status-codes-explained-for-data-analysts-what-200-404-and-429-actually-mean</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/http-status-codes-explained-for-data-analysts-what-200-404-and-429-actually-mean</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>A short guide to the HTTP status codes you&apos;ll actually run into while pulling data from an API, and what each one tells you to fix.</description>
+  </item>
+  <item>
+    <title>Power BI Desktop vs. Power BI Service: What Each One Actually Does</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bi-desktop-vs-power-bi-service-what-each-one-actually-does</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bi-desktop-vs-power-bi-service-what-each-one-actually-does</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Power BI Desktop and the Power BI Service aren&apos;t two names for the same thing — they split the work of building a report from the work of sharing it.</description>
+  </item>
+  <item>
     <title>Building a Dumbbell Chart Natively in PowerPoint to Show Change Between Two Points</title>
     <link>https://blog-website-navy-one.vercel.app/blog/building-a-dumbbell-chart-natively-in-powerpoint-to-show-change-between-two-points</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/building-a-dumbbell-chart-natively-in-powerpoint-to-show-change-between-two-points</guid>
