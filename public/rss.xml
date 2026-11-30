@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Styling Data Table Rows by Their Own Cell Values with CSS :has() — No JavaScript Required</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/styling-data-table-rows-by-their-own-cell-values-with-css-has-no-javascript-required</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/styling-data-table-rows-by-their-own-cell-values-with-css-has-no-javascript-required</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>The :has() pseudo-class lets a row&apos;s style depend on what&apos;s inside one of its own cells, which used to require a line of JavaScript for every row.</description>
+  </item>
+  <item>
+    <title>Translytical Task Flows in Power BI: Letting Report Viewers Write Data Back Without Leaving the Report</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/translytical-task-flows-in-power-bi-letting-report-viewers-write-data-back-without-leaving-the-report</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/translytical-task-flows-in-power-bi-letting-report-viewers-write-data-back-without-leaving-the-report</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>A Fabric feature that lets someone act on a number they see in a Power BI report — approve it, flag it, update it — without opening a separate app to do it.</description>
+  </item>
+  <item>
+    <title>Using Excel&apos;s Name Manager to Find and Fix Broken Named Ranges Before They Wreck a Formula</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-excels-name-manager-to-find-and-fix-broken-named-ranges-before-they-wreck-a-formula</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-excels-name-manager-to-find-and-fix-broken-named-ranges-before-they-wreck-a-formula</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Name Manager is the control panel for every defined name in a workbook — most people only open it once to create a name and never come back to audit it.</description>
+  </item>
+  <item>
+    <title>Using PowerPoint&apos;s Animation Pane to Reorder and Retime Multiple Effects on a Data Slide</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-animation-pane-to-reorder-and-retime-multiple-effects-on-a-data-slide</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-animation-pane-to-reorder-and-retime-multiple-effects-on-a-data-slide</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Once a slide has more than one or two animated objects, the ribbon stops being enough — the Animation Pane is the list view that actually lets you manage the sequence.</description>
+  </item>
+  <item>
     <title>Building a One-Slide Executive Summary That Stakeholders Can Read Without Opening the Full Deck</title>
     <link>https://blog-website-navy-one.vercel.app/blog/building-a-one-slide-executive-summary-that-stakeholders-can-read-without-opening-the-full-deck</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/building-a-one-slide-executive-summary-that-stakeholders-can-read-without-opening-the-full-deck</guid>
