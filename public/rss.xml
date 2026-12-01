@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Adding Dataset Schema Markup to Your React Blog So Google&apos;s Dataset Search Can Find Your Example Data</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/adding-dataset-schema-markup-to-your-react-blog-so-googles-dataset-search-can-find-your-example-data</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/adding-dataset-schema-markup-to-your-react-blog-so-googles-dataset-search-can-find-your-example-data</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A tutorial post that links to a downloadable sample CSV can be indexed by name in Google&apos;s Dataset Search, not just regular web search, with one more JSON-LD block.</description>
+  </item>
+  <item>
+    <title>DAX GENERATESERIES: Building a Custom Number Axis for Histogram Bins in Power BI</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-generateseries-building-a-custom-number-axis-for-histogram-bins-in-power-bi</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-generateseries-building-a-custom-number-axis-for-histogram-bins-in-power-bi</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Power BI&apos;s visual gallery has a histogram, but it picks the bin width for you — GENERATESERIES builds the bin table that lets you pick it yourself.</description>
+  </item>
+  <item>
+    <title>Excel&apos;s TRANSPOSE Function: Flipping Rows and Columns Live, Not Just a One-Time Paste</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-transpose-function-flipping-rows-and-columns-live-not-just-a-one-time-paste</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-transpose-function-flipping-rows-and-columns-live-not-just-a-one-time-paste</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Paste Special&apos;s Transpose option flips a range once — the TRANSPOSE function keeps flipping it every time the source changes.</description>
+  </item>
+  <item>
+    <title>PowerPoint for the Web vs. Desktop: What Actually Breaks When You Build a Data Deck in the Browser</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/powerpoint-for-the-web-vs-desktop-what-actually-breaks-when-you-build-a-data-deck-in-the-browser</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/powerpoint-for-the-web-vs-desktop-what-actually-breaks-when-you-build-a-data-deck-in-the-browser</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    <description>PowerPoint for the web looks like the desktop app at a glance, but a few of its gaps land right on the chart- and macro-heavy parts of a data deck.</description>
+  </item>
+  <item>
     <title>Styling Data Table Rows by Their Own Cell Values with CSS :has() — No JavaScript Required</title>
     <link>https://blog-website-navy-one.vercel.app/blog/styling-data-table-rows-by-their-own-cell-values-with-css-has-no-javascript-required</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/styling-data-table-rows-by-their-own-cell-values-with-css-has-no-javascript-required</guid>
