@@ -657,6 +657,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/choosing-a-categorical-sequential-or-diverging-color-palette-for-powerpoint-data-charts</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/choosing-colorblind-friendly-palettes-for-data-charts-in-powerpoint</loc>
     <lastmod>2026-07-28</lastmod>
     <priority>0.7</priority>
@@ -1194,6 +1199,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-database-functions-dsum-dcount-and-daverage-for-criteria-based-analysis</loc>
     <lastmod>2026-10-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-error-messages-explained-what-ref-value-name-and-num-actually-mean</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1854,6 +1864,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-semantic-link-querying-your-semantic-model-with-pandas-from-a-fabric-notebook</loc>
     <lastmod>2026-11-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-slicers-101-single-select-multi-select-dropdown-and-list</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2749,6 +2764,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/vlookups-approximate-match-building-tax-and-commission-tier-lookups-in-excel</loc>
     <lastmod>2026-09-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/web-components-101-building-a-reusable-kpi-card-without-a-framework</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
