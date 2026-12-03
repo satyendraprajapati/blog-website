@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Connecting to Power BI&apos;s XMLA Endpoint: Managing a Dataset From SSMS or Tabular Editor</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/connecting-to-power-bis-xmla-endpoint-managing-a-dataset-from-ssms-or-tabular-editor</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/connecting-to-power-bis-xmla-endpoint-managing-a-dataset-from-ssms-or-tabular-editor</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Premium, PPU, and Fabric workspaces expose a read/write XMLA endpoint, which lets you manage a dataset&apos;s model with the same external tools SQL Server Analysis Services admins have used for years.</description>
+  </item>
+  <item>
+    <title>Excel&apos;s FORECAST.ETS Function: Seasonal Forecasting Beyond a Straight Trend Line</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-forecast-ets-function-seasonal-forecasting-beyond-a-straight-trend-line</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-forecast-ets-function-seasonal-forecasting-beyond-a-straight-trend-line</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>FORECAST.LINEAR draws a straight line through your data, but FORECAST.ETS detects and repeats a seasonal pattern instead -- here&apos;s when to reach for it.</description>
+  </item>
+  <item>
+    <title>Getting Data Out of a PowerPoint Deck and Back Into Excel When You Don&apos;t Have the Source File</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/getting-data-out-of-a-powerpoint-deck-and-back-into-excel-when-you-dont-have-the-source-file</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/getting-data-out-of-a-powerpoint-deck-and-back-into-excel-when-you-dont-have-the-source-file</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>When you inherit a deck without its source workbook, PowerPoint still gives you a few reliable ways to recover the numbers behind a table or chart.</description>
+  </item>
+  <item>
+    <title>JSON vs. CSV vs. Parquet: Choosing the Right Data Format to Publish on Your Portfolio Site</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/json-vs-csv-vs-parquet-choosing-the-right-data-format-to-publish-on-your-portfolio-site</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/json-vs-csv-vs-parquet-choosing-the-right-data-format-to-publish-on-your-portfolio-site</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The three formats you&apos;re most likely to ship alongside a dashboard or case study each trade off differently on file size, parse speed, and how much tooling the browser needs.</description>
+  </item>
+  <item>
     <title>Choosing a Categorical, Sequential, or Diverging Color Palette for PowerPoint Data Charts</title>
     <link>https://blog-website-navy-one.vercel.app/blog/choosing-a-categorical-sequential-or-diverging-color-palette-for-powerpoint-data-charts</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/choosing-a-categorical-sequential-or-diverging-color-palette-for-powerpoint-data-charts</guid>

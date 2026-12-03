@@ -727,6 +727,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/connecting-to-power-bis-xmla-endpoint-managing-a-dataset-from-ssms-or-tabular-editor</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/consolidating-data-from-multiple-sheets-in-excel-the-consolidate-tool-and-3-d-references</loc>
     <lastmod>2026-08-30</lastmod>
     <priority>0.7</priority>
@@ -1212,6 +1217,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-forecast-ets-function-seasonal-forecasting-beyond-a-straight-trend-line</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-formulatext-function-documenting-formulas-next-to-the-cells-that-use-them</loc>
     <lastmod>2026-11-20</lastmod>
     <priority>0.7</priority>
@@ -1402,6 +1412,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/getting-data-out-of-a-powerpoint-deck-and-back-into-excel-when-you-dont-have-the-source-file</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/getting-started-with-excel-macros-recording-your-first-one</loc>
     <lastmod>2026-07-27</lastmod>
     <priority>0.7</priority>
@@ -1499,6 +1514,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/isnumber-istext-and-countblank-catching-data-type-problems-before-they-break-a-formula-in-excel</loc>
     <lastmod>2026-11-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/json-vs-csv-vs-parquet-choosing-the-right-data-format-to-publish-on-your-portfolio-site</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
