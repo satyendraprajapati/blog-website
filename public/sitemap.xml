@@ -1247,6 +1247,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-native-funnel-chart-visualizing-stage-by-stage-drop-off</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-native-waterfall-chart-for-bridging-budget-to-actual-and-other-variance-stories</loc>
     <lastmod>2026-09-18</lastmod>
     <priority>0.7</priority>
@@ -2057,6 +2062,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-waterfall-chart-bridging-a-metric-from-start-to-finish</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-query-parameters-making-a-query-reusable-without-editing-the-m-code</loc>
     <lastmod>2026-10-05</lastmod>
     <priority>0.7</priority>
@@ -2284,6 +2294,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/sensitivity-labels-in-power-bi-classifying-and-protecting-confidential-reports-and-datasets</loc>
     <lastmod>2026-10-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/server-sent-events-explained-pushing-live-data-to-a-dashboard-without-polling-or-websockets</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2659,6 +2674,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-ink-equation-tool-to-add-statistical-formulas-to-a-data-slide</loc>
     <lastmod>2026-10-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-mark-as-final-to-signal-a-data-deck-is-done-and-why-its-not-real-protection</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

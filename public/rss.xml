@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Excel&apos;s Native Funnel Chart: Visualizing Stage-by-Stage Drop-Off</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-native-funnel-chart-visualizing-stage-by-stage-drop-off</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-native-funnel-chart-visualizing-stage-by-stage-drop-off</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Excel has had a built-in funnel chart since 2016 that shows where a process loses people or orders at each stage — here&apos;s when to use it and how to build one correctly.</description>
+  </item>
+  <item>
+    <title>Power BI&apos;s Waterfall Chart: Bridging a Metric from Start to Finish</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bis-waterfall-chart-bridging-a-metric-from-start-to-finish</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-waterfall-chart-bridging-a-metric-from-start-to-finish</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Power BI&apos;s built-in Waterfall visual breaks a total into the increases and decreases that produced it, which is exactly what budget-vs-actual and period-over-period questions need.</description>
+  </item>
+  <item>
+    <title>Server-Sent Events Explained: Pushing Live Data to a Dashboard Without Polling or WebSockets</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/server-sent-events-explained-pushing-live-data-to-a-dashboard-without-polling-or-websockets</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/server-sent-events-explained-pushing-live-data-to-a-dashboard-without-polling-or-websockets</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description>When a dashboard only needs the server to push updates one way, Server-Sent Events give you a live-updating connection with far less setup than WebSockets.</description>
+  </item>
+  <item>
+    <title>Using PowerPoint&apos;s Mark as Final to Signal a Data Deck Is Done (and Why It&apos;s Not Real Protection)</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-mark-as-final-to-signal-a-data-deck-is-done-and-why-its-not-real-protection</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-mark-as-final-to-signal-a-data-deck-is-done-and-why-its-not-real-protection</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Mark as Final flags a data deck as finished and makes it open read-only by default, but it&apos;s a courtesy signal, not a security feature — here&apos;s what it actually does and doesn&apos;t do.</description>
+  </item>
+  <item>
     <title>Connecting to Power BI&apos;s XMLA Endpoint: Managing a Dataset From SSMS or Tabular Editor</title>
     <link>https://blog-website-navy-one.vercel.app/blog/connecting-to-power-bis-xmla-endpoint-managing-a-dataset-from-ssms-or-tabular-editor</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/connecting-to-power-bis-xmla-endpoint-managing-a-dataset-from-ssms-or-tabular-editor</guid>
