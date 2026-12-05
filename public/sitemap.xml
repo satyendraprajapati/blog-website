@@ -1457,6 +1457,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/grouping-data-points-directly-in-a-power-bi-visual-without-writing-dax</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/grouping-layering-and-z-order-in-powerpoint-for-complex-data-slide-compositions</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.7</priority>
@@ -2492,6 +2497,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/typography-and-font-pairing-for-data-slides-in-powerpoint</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/understanding-cors-errors-why-your-browser-blocks-that-api-call-a-data-analysts-guide</loc>
     <lastmod>2026-11-01</lastmod>
     <priority>0.7</priority>
@@ -2514,6 +2524,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-animation-and-reveal-timing-in-powerpoint-for-data-slides</loc>
     <lastmod>2026-07-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-benfords-law-in-excel-to-spot-potential-fraud-or-data-entry-errors</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2734,6 +2749,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-presenter-coach-to-rehearse-a-data-readout-before-you-present-it</loc>
     <lastmod>2026-08-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-reacts-context-api-to-share-a-global-filter-across-your-data-portfolios-dashboard-widgets</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

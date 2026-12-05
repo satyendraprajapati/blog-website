@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Grouping Data Points Directly in a Power BI Visual Without Writing DAX</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/grouping-data-points-directly-in-a-power-bi-visual-without-writing-dax</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/grouping-data-points-directly-in-a-power-bi-visual-without-writing-dax</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Power BI&apos;s built-in Group feature lets you merge categories straight from a visual&apos;s legend or axis, without a DAX measure or a Power Query step.</description>
+  </item>
+  <item>
+    <title>Typography and Font Pairing for Data Slides in PowerPoint</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/typography-and-font-pairing-for-data-slides-in-powerpoint</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/typography-and-font-pairing-for-data-slides-in-powerpoint</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Font choice does more to make a data slide look polished or amateurish than almost any chart formatting decision — here&apos;s how to pick and pair type on purpose.</description>
+  </item>
+  <item>
+    <title>Using Benford&apos;s Law in Excel to Spot Potential Fraud or Data Entry Errors</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-benfords-law-in-excel-to-spot-potential-fraud-or-data-entry-errors</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-benfords-law-in-excel-to-spot-potential-fraud-or-data-entry-errors</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A first-digit frequency check built from a handful of Excel formulas that can flag fabricated numbers or systematic data entry errors before you report on them.</description>
+  </item>
+  <item>
+    <title>Using React&apos;s Context API to Share a Global Filter Across Your Data Portfolio&apos;s Dashboard Widgets</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-reacts-context-api-to-share-a-global-filter-across-your-data-portfolios-dashboard-widgets</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-reacts-context-api-to-share-a-global-filter-across-your-data-portfolios-dashboard-widgets</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How to use React&apos;s built-in Context API so a date-range or category filter picked in one place updates every chart and table on a dashboard page, without passing props down through every component.</description>
+  </item>
+  <item>
     <title>Excel&apos;s Native Funnel Chart: Visualizing Stage-by-Stage Drop-Off</title>
     <link>https://blog-website-navy-one.vercel.app/blog/excels-native-funnel-chart-visualizing-stage-by-stage-drop-off</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/excels-native-funnel-chart-visualizing-stage-by-stage-drop-off</guid>
