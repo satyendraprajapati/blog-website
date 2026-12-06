@@ -327,6 +327,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/api-keys-vs-oauth-how-api-authentication-actually-works-for-data-analysts</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/auditing-and-fixing-accessibility-issues-on-your-react-blog-with-axe-devtools</loc>
     <lastmod>2026-08-20</lastmod>
     <priority>0.7</priority>
@@ -1362,6 +1367,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/fixing-numbers-stored-as-text-in-excel-value-numbervalue-and-the-green-triangle</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/fixing-react-routers-scroll-position-so-blog-navigation-doesnt-jump-to-the-bottom</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.7</priority>
@@ -2009,6 +2019,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-funnel-chart-visualizing-conversion-drop-off-across-stages</loc>
     <lastmod>2026-11-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-gauge-visual-showing-a-single-kpi-against-a-target-range</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2844,6 +2859,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/websockets-explained-getting-live-updating-data-into-a-dashboard-without-polling</loc>
     <lastmod>2026-11-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/when-and-when-not-to-use-a-pie-or-donut-chart-on-a-powerpoint-data-slide</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

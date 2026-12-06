@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>API Keys vs. OAuth: How API Authentication Actually Works for Data Analysts</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/api-keys-vs-oauth-how-api-authentication-actually-works-for-data-analysts</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/api-keys-vs-oauth-how-api-authentication-actually-works-for-data-analysts</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The difference between an API key, Basic Auth, and OAuth 2.0 -- and why one of them means your script can&apos;t just run on its own without a browser step.</description>
+  </item>
+  <item>
+    <title>Fixing Numbers Stored as Text in Excel: VALUE, NUMBERVALUE, and the Green Triangle</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/fixing-numbers-stored-as-text-in-excel-value-numbervalue-and-the-green-triangle</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/fixing-numbers-stored-as-text-in-excel-value-numbervalue-and-the-green-triangle</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Why SUM returns 0 or #VALUE! on a column that looks like numbers, and the three ways to actually convert text-formatted numbers back into math-ready values in Excel.</description>
+  </item>
+  <item>
+    <title>Power BI&apos;s Gauge Visual: Showing a Single KPI Against a Target Range</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bis-gauge-visual-showing-a-single-kpi-against-a-target-range</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-gauge-visual-showing-a-single-kpi-against-a-target-range</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How to wire up Power BI&apos;s native Gauge visual with a value, a target, and min/max bounds so a single KPI reads at a glance without a card or a KPI visual.</description>
+  </item>
+  <item>
+    <title>When (and When Not) to Use a Pie or Donut Chart on a PowerPoint Data Slide</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/when-and-when-not-to-use-a-pie-or-donut-chart-on-a-powerpoint-data-slide</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/when-and-when-not-to-use-a-pie-or-donut-chart-on-a-powerpoint-data-slide</guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Pie and donut charts are the most overused and most misused chart in PowerPoint decks -- here&apos;s the actual test for when one earns its spot on a data slide.</description>
+  </item>
+  <item>
     <title>Grouping Data Points Directly in a Power BI Visual Without Writing DAX</title>
     <link>https://blog-website-navy-one.vercel.app/blog/grouping-data-points-directly-in-a-power-bi-visual-without-writing-dax</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/grouping-data-points-directly-in-a-power-bi-visual-without-writing-dax</guid>
