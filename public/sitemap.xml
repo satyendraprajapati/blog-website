@@ -797,6 +797,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/dax-basics-countrows-distinctcount-and-sameperiodlastyear-explained</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-basics-understanding-calculate</loc>
     <lastmod>2026-07-18</lastmod>
     <priority>0.7</priority>
@@ -2277,6 +2282,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/reviewing-and-presenting-data-decks-from-the-powerpoint-mobile-app</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/round-roundup-rounddown-and-mround-getting-rounding-right-in-excel-reports</loc>
     <lastmod>2026-09-26</lastmod>
     <priority>0.7</priority>
@@ -2504,6 +2514,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/turning-on-live-captions-and-subtitles-for-more-accessible-data-presentations-in-powerpoint</loc>
     <lastmod>2026-08-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/two-way-lookups-in-excel-with-index-and-match</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2814,6 +2829,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-vercel-preview-deployments-to-review-blog-changes-before-they-go-live</loc>
     <lastmod>2026-08-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/validating-blog-post-frontmatter-at-build-time-so-a-bad-post-never-reaches-production</loc>
+    <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

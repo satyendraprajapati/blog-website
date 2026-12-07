@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>DAX Basics: COUNTROWS, DISTINCTCOUNT, and SAMEPERIODLASTYEAR Explained</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-basics-countrows-distinctcount-and-sameperiodlastyear-explained</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-basics-countrows-distinctcount-and-sameperiodlastyear-explained</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The three DAX functions behind most basic counting and year-over-year measures in Power BI.</description>
+  </item>
+  <item>
+    <title>Reviewing and Presenting Data Decks from the PowerPoint Mobile App</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/reviewing-and-presenting-data-decks-from-the-powerpoint-mobile-app</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/reviewing-and-presenting-data-decks-from-the-powerpoint-mobile-app</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <description>What actually works, and what quietly breaks, when you check a data deck on the PowerPoint mobile app before a meeting.</description>
+  </item>
+  <item>
+    <title>Two-Way Lookups in Excel with INDEX and MATCH</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/two-way-lookups-in-excel-with-index-and-match</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/two-way-lookups-in-excel-with-index-and-match</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How to pull a value out of a grid by matching both a row and a column, using INDEX and MATCH together.</description>
+  </item>
+  <item>
+    <title>Validating Blog Post Frontmatter at Build Time So a Bad Post Never Reaches Production</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/validating-blog-post-frontmatter-at-build-time-so-a-bad-post-never-reaches-production</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/validating-blog-post-frontmatter-at-build-time-so-a-bad-post-never-reaches-production</guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A small Node script that checks every markdown post&apos;s frontmatter before the build, so a missing title or bad date never ships.</description>
+  </item>
+  <item>
     <title>API Keys vs. OAuth: How API Authentication Actually Works for Data Analysts</title>
     <link>https://blog-website-navy-one.vercel.app/blog/api-keys-vs-oauth-how-api-authentication-actually-works-for-data-analysts</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/api-keys-vs-oauth-how-api-authentication-actually-works-for-data-analysts</guid>
