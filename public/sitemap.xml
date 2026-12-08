@@ -647,6 +647,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/cancelling-stale-api-requests-in-a-react-data-dashboard-with-abortcontroller-and-a-custom-hook</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/catching-broken-internal-links-in-your-react-blog-before-they-reach-production</loc>
     <lastmod>2026-08-23</lastmod>
     <priority>0.7</priority>
@@ -887,6 +892,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/dax-naturalinnerjoin-and-naturalleftouterjoin-combining-tables-without-a-relationship</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-parallelperiod-shifting-a-date-range-by-months-or-quarters-without-hardcoding-a-year</loc>
     <lastmod>2026-11-25</lastmod>
     <priority>0.7</priority>
@@ -1004,6 +1014,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/embedding-an-explainer-video-in-a-powerpoint-data-slide-online-video-vs-linked-vs-embedded-file</loc>
     <lastmod>2026-11-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/embedding-an-interactive-excel-pivotchart-and-slicer-in-powerpoint-so-you-can-filter-live-during-a-presentation</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1289,6 +1304,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-show-formulas-view-documenting-and-auditing-a-workbook-before-handoff</loc>
     <lastmod>2026-11-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-show-report-filter-pages-splitting-one-pivottable-into-a-sheet-per-category</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

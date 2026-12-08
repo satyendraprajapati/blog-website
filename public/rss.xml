@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Cancelling Stale API Requests in a React Data Dashboard with AbortController and a Custom Hook</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/cancelling-stale-api-requests-in-a-react-data-dashboard-with-abortcontroller-and-a-custom-hook</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/cancelling-stale-api-requests-in-a-react-data-dashboard-with-abortcontroller-and-a-custom-hook</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Switching filters fast can let an old, slow API response arrive after a newer one and silently overwrite it with stale data — AbortController stops that race before it happens.</description>
+  </item>
+  <item>
+    <title>DAX&apos;s NATURALINNERJOIN and NATURALLEFTOUTERJOIN: Combining Tables Without a Relationship</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-naturalinnerjoin-and-naturalleftouterjoin-combining-tables-without-a-relationship</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-naturalinnerjoin-and-naturalleftouterjoin-combining-tables-without-a-relationship</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Two lesser-known table functions join two tables on their matching column names inside a single measure or calculated table, without touching the model&apos;s relationships.</description>
+  </item>
+  <item>
+    <title>Embedding an Interactive Excel PivotChart and Slicer in PowerPoint So You Can Filter Live During a Presentation</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/embedding-an-interactive-excel-pivotchart-and-slicer-in-powerpoint-so-you-can-filter-live-during-a-presentation</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/embedding-an-interactive-excel-pivotchart-and-slicer-in-powerpoint-so-you-can-filter-live-during-a-presentation</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <description>An OLE-embedded PivotChart with a slicer lets you click through regions or product lines mid-meeting, instead of flipping to a spare slide you prepared just in case.</description>
+  </item>
+  <item>
+    <title>Excel&apos;s Show Report Filter Pages: Splitting One PivotTable into a Sheet per Category</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-show-report-filter-pages-splitting-one-pivottable-into-a-sheet-per-category</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-show-report-filter-pages-splitting-one-pivottable-into-a-sheet-per-category</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A one-click PivotTable command turns a single report filter into a full set of sheets, one per region, rep, or category, without copying and re-filtering anything by hand.</description>
+  </item>
+  <item>
     <title>DAX Basics: COUNTROWS, DISTINCTCOUNT, and SAMEPERIODLASTYEAR Explained</title>
     <link>https://blog-website-navy-one.vercel.app/blog/dax-basics-countrows-distinctcount-and-sameperiodlastyear-explained</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/dax-basics-countrows-distinctcount-and-sameperiodlastyear-explained</guid>
