@@ -852,6 +852,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/dax-firstnonblank-and-lastnonblank-finding-the-first-or-last-value-without-sorting</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-format-converting-numbers-and-dates-to-custom-text-inside-a-power-bi-measure</loc>
     <lastmod>2026-11-02</lastmod>
     <priority>0.7</priority>
@@ -1069,6 +1074,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excel-financial-functions-npv-irr-and-pmt-for-quick-payback-and-roi-checks</loc>
     <lastmod>2026-09-19</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excel-for-the-web-vs-desktop-what-actually-breaks-for-data-analysts</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1359,6 +1369,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/exporting-a-powerpoint-data-slide-as-an-animated-gif-for-quick-slack-and-email-previews</loc>
     <lastmod>2026-11-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/exporting-a-single-powerpoint-data-slide-as-a-vertical-image-for-linkedin-and-instagram</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2339,6 +2354,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/self-hosting-google-fonts-in-a-vite-react-blog-to-cut-a-render-blocking-request</loc>
     <lastmod>2026-09-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/semantic-html-for-data-analysts-markup-that-screen-readers-and-google-can-actually-understand</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

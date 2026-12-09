@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>DAX FIRSTNONBLANK and LASTNONBLANK: Finding the First or Last Value Without Sorting</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-firstnonblank-and-lastnonblank-finding-the-first-or-last-value-without-sorting</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-firstnonblank-and-lastnonblank-finding-the-first-or-last-value-without-sorting</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A measure for &apos;this customer&apos;s first order date&apos; or &apos;the latest meter reading&apos; that works correctly even when rows aren&apos;t stored in order.</description>
+  </item>
+  <item>
+    <title>Excel for the Web vs. Desktop: What Actually Breaks for Data Analysts</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excel-for-the-web-vs-desktop-what-actually-breaks-for-data-analysts</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excel-for-the-web-vs-desktop-what-actually-breaks-for-data-analysts</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Opening a workbook in a browser is handy on a locked-down machine, but a handful of analyst features quietly stop working -- here&apos;s what to check before you build a report there.</description>
+  </item>
+  <item>
+    <title>Exporting a Single PowerPoint Data Slide as a Vertical Image for LinkedIn and Instagram</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/exporting-a-single-powerpoint-data-slide-as-a-vertical-image-for-linkedin-and-instagram</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/exporting-a-single-powerpoint-data-slide-as-a-vertical-image-for-linkedin-and-instagram</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Your deck is built at 16:9 for a meeting room screen, but the stat or chart you want to share on social media needs to be tall, not wide -- here&apos;s how to make one slide work for both without rebuilding the deck.</description>
+  </item>
+  <item>
+    <title>Semantic HTML for Data Analysts: Markup That Screen Readers and Google Can Actually Understand</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/semantic-html-for-data-analysts-markup-that-screen-readers-and-google-can-actually-understand</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/semantic-html-for-data-analysts-markup-that-screen-readers-and-google-can-actually-understand</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    <description>If your portfolio site&apos;s JSX is built out of nested divs with class names doing all the work, both search engines and screen readers are guessing at its structure -- a handful of the right tags fixes that for free.</description>
+  </item>
+  <item>
     <title>Cancelling Stale API Requests in a React Data Dashboard with AbortController and a Custom Hook</title>
     <link>https://blog-website-navy-one.vercel.app/blog/cancelling-stale-api-requests-in-a-react-data-dashboard-with-abortcontroller-and-a-custom-hook</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/cancelling-stale-api-requests-in-a-react-data-dashboard-with-abortcontroller-and-a-custom-hook</guid>
