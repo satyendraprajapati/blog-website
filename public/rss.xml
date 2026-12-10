@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Faking a Sparkline Inside a PowerPoint Table Cell With a Tiny Line Shape</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/faking-a-sparkline-inside-a-powerpoint-table-cell-with-a-tiny-line-shape</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/faking-a-sparkline-inside-a-powerpoint-table-cell-with-a-tiny-line-shape</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>PowerPoint tables have no built-in sparkline, but a tiny freeform line or scribble shape sized to fit a cell gets you the same at-a-glance trend without linking back to Excel.</description>
+  </item>
+  <item>
+    <title>Office Scripts: Automating Excel for the Web Without VBA</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/office-scripts-automating-excel-for-the-web-without-vba</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/office-scripts-automating-excel-for-the-web-without-vba</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A TypeScript-based automation tool built into Excel for the web that runs the same repetitive cleanup steps VBA does, without a macro-enabled file or desktop Excel.</description>
+  </item>
+  <item>
+    <title>Power BI&apos;s Ribbon Chart: Visualizing Rank Changes Over Time</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bis-ribbon-chart-visualizing-rank-changes-over-time</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-ribbon-chart-visualizing-rank-changes-over-time</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How Power BI&apos;s native Ribbon Chart shows which category is ranked first at each point in time, and when it beats a stacked column or line chart for that story.</description>
+  </item>
+  <item>
+    <title>SQL Common Table Expressions (CTEs): Writing Readable Multi-Step Queries for Data Analysts</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/sql-common-table-expressions-ctes-writing-readable-multi-step-queries-for-data-analysts</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/sql-common-table-expressions-ctes-writing-readable-multi-step-queries-for-data-analysts</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How WITH-clause CTEs break a tangled multi-step SQL query into named, readable stages instead of a wall of nested subqueries.</description>
+  </item>
+  <item>
     <title>DAX FIRSTNONBLANK and LASTNONBLANK: Finding the First or Last Value Without Sorting</title>
     <link>https://blog-website-navy-one.vercel.app/blog/dax-firstnonblank-and-lastnonblank-finding-the-first-or-last-value-without-sorting</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/dax-firstnonblank-and-lastnonblank-finding-the-first-or-last-value-without-sorting</guid>

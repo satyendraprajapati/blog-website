@@ -1387,6 +1387,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/faking-a-sparkline-inside-a-powerpoint-table-cell-with-a-tiny-line-shape</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/fetching-and-parsing-json-from-a-public-api-with-javascript-a-data-analysts-guide</loc>
     <lastmod>2026-11-05</lastmod>
     <priority>0.7</priority>
@@ -1664,6 +1669,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/observable-plot-a-lighter-weight-alternative-to-d3-for-quick-code-based-data-charts</loc>
     <lastmod>2026-10-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/office-scripts-automating-excel-for-the-web-without-vba</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2112,6 +2122,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-ribbon-chart-visualizing-rank-changes-over-time</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-show-items-with-no-data-keeping-empty-categories-visible</loc>
     <lastmod>2026-11-06</lastmod>
     <priority>0.7</priority>
@@ -2444,6 +2459,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/splitting-and-extracting-text-in-excel-flash-fill-text-to-columns-and-textbefore-textafter</loc>
     <lastmod>2026-08-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/sql-common-table-expressions-ctes-writing-readable-multi-step-queries-for-data-analysts</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
