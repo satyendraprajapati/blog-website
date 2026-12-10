@@ -5,6 +5,13 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Drawing a Lightweight Sparkline with the HTML5 Canvas API (No Charting Library)</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/drawing-a-lightweight-sparkline-with-the-html5-canvas-api-no-charting-library</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/drawing-a-lightweight-sparkline-with-the-html5-canvas-api-no-charting-library</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How to draw a tiny trend sparkline directly on an HTML canvas element with plain JavaScript, no charting library required.</description>
+  </item>
+  <item>
     <title>Faking a Sparkline Inside a PowerPoint Table Cell With a Tiny Line Shape</title>
     <link>https://blog-website-navy-one.vercel.app/blog/faking-a-sparkline-inside-a-powerpoint-table-cell-with-a-tiny-line-shape</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/faking-a-sparkline-inside-a-powerpoint-table-cell-with-a-tiny-line-shape</guid>
@@ -24,13 +31,6 @@
     <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-ribbon-chart-visualizing-rank-changes-over-time</guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     <description>How Power BI&apos;s native Ribbon Chart shows which category is ranked first at each point in time, and when it beats a stacked column or line chart for that story.</description>
-  </item>
-  <item>
-    <title>SQL Common Table Expressions (CTEs): Writing Readable Multi-Step Queries for Data Analysts</title>
-    <link>https://blog-website-navy-one.vercel.app/blog/sql-common-table-expressions-ctes-writing-readable-multi-step-queries-for-data-analysts</link>
-    <guid>https://blog-website-navy-one.vercel.app/blog/sql-common-table-expressions-ctes-writing-readable-multi-step-queries-for-data-analysts</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    <description>How WITH-clause CTEs break a tangled multi-step SQL query into named, readable stages instead of a wall of nested subqueries.</description>
   </item>
   <item>
     <title>DAX FIRSTNONBLANK and LASTNONBLANK: Finding the First or Last Value Without Sorting</title>

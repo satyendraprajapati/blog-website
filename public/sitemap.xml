@@ -982,6 +982,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/drawing-a-lightweight-sparkline-with-the-html5-canvas-api-no-charting-library</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/embedding-a-live-editable-excel-worksheet-in-powerpoint-for-on-the-fly-data-exploration</loc>
     <lastmod>2026-08-26</lastmod>
     <priority>0.7</priority>
@@ -2459,11 +2464,6 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/splitting-and-extracting-text-in-excel-flash-fill-text-to-columns-and-textbefore-textafter</loc>
     <lastmod>2026-08-05</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://blog-website-navy-one.vercel.app/blog/sql-common-table-expressions-ctes-writing-readable-multi-step-queries-for-data-analysts</loc>
-    <lastmod>2026-12-10</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
