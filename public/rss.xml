@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Adding Skeleton Loading Screens for Embedded Charts in Your React Blog</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/adding-skeleton-loading-screens-for-embedded-charts-in-your-react-blog</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/adding-skeleton-loading-screens-for-embedded-charts-in-your-react-blog</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Swapping a blank gap or spinner for a skeleton placeholder while a chart embed or async dashboard loads, so the page feels instant instead of broken.</description>
+  </item>
+  <item>
+    <title>Excel&apos;s Status Bar: Instant Sum, Average, and Count Without Writing a Formula</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excel-status-bar-instant-sum-average-and-count-without-writing-a-formula</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excel-status-bar-instant-sum-average-and-count-without-writing-a-formula</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Right-click Excel&apos;s status bar to turn it into a customizable panel of instant stats for any selection, so you can sanity-check a range without touching a single formula.</description>
+  </item>
+  <item>
+    <title>Saving a Custom Chart as a Reusable Chart Template (.crtx) in PowerPoint</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/saving-a-custom-chart-as-a-reusable-chart-template-crtx-in-powerpoint</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/saving-a-custom-chart-as-a-reusable-chart-template-crtx-in-powerpoint</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Once you&apos;ve built a chart with the exact colors, fonts, and formatting your data decks use, PowerPoint&apos;s &apos;Save as Template&apos; turns it into a one-click starting point for every future chart.</description>
+  </item>
+  <item>
+    <title>Testing Row-Level Security in Power BI with View As Roles Before You Publish</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/testing-row-level-security-in-power-bi-with-view-as-roles-before-you-publish</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/testing-row-level-security-in-power-bi-with-view-as-roles-before-you-publish</guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Power BI Desktop&apos;s View As Roles button lets you see your report exactly as a specific user or role would, catching row-level security mistakes before they ever reach the published workspace.</description>
+  </item>
+  <item>
     <title>Markdown vs. MDX: When Your Blog Post Needs an Actual React Component, Not Just Text</title>
     <link>https://blog-website-navy-one.vercel.app/blog/markdown-vs-mdx-when-your-blog-post-needs-an-actual-react-component-not-just-text</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/markdown-vs-mdx-when-your-blog-post-needs-an-actual-react-component-not-just-text</guid>

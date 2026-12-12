@@ -282,6 +282,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/adding-skeleton-loading-screens-for-embedded-charts-in-your-react-blog</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/adding-slicers-to-a-regular-excel-table-without-building-a-pivottable-first</loc>
     <lastmod>2026-11-19</lastmod>
     <priority>0.7</priority>
@@ -1164,6 +1169,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excel-sparklines-compact-in-cell-charts-for-reports</loc>
     <lastmod>2026-07-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excel-status-bar-instant-sum-average-and-count-without-writing-a-formula</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2382,6 +2392,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/saving-a-custom-chart-as-a-reusable-chart-template-crtx-in-powerpoint</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/saving-a-custom-powerpoint-theme-so-every-data-deck-matches-your-brand</loc>
     <lastmod>2026-10-11</lastmod>
     <priority>0.7</priority>
@@ -2524,6 +2539,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/take-drop-chooserows-choosecols-and-expand-excels-array-reshaping-functions</loc>
     <lastmod>2026-09-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/testing-row-level-security-in-power-bi-with-view-as-roles-before-you-publish</loc>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
