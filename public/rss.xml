@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Building a Customer Retention Cohort Table in Excel</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/building-a-customer-retention-cohort-table-in-excel</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/building-a-customer-retention-cohort-table-in-excel</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A step-by-step way to build a month-by-month retention cohort table in Excel using COUNTIFS and a Table of transaction dates, without any add-ins.</description>
+  </item>
+  <item>
+    <title>Choosing a Light or Dark Background for a Data Deck Based on Where You&apos;ll Present It</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/choosing-a-light-or-dark-background-for-a-data-deck-based-on-where-youll-present-it</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/choosing-a-light-or-dark-background-for-a-data-deck-based-on-where-youll-present-it</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The right background for a data deck depends more on the room you&apos;ll present in than on personal taste -- here&apos;s how to decide between light and dark themes before you build a single slide.</description>
+  </item>
+  <item>
+    <title>Understanding the DOM: A Data Analyst&apos;s Guide to How a Web Page Updates Without a Full Reload</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/understanding-the-dom-a-data-analysts-guide-to-how-a-web-page-updates-without-a-full-reload</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/understanding-the-dom-a-data-analysts-guide-to-how-a-web-page-updates-without-a-full-reload</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>What the DOM actually is, and why a React dashboard can update a chart instantly without reloading the page, explained for analysts coming from Excel or Power BI, not web dev.</description>
+  </item>
+  <item>
+    <title>What Is Microsoft Fabric, and Does a Power BI Analyst Need to Care Yet?</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/what-is-microsoft-fabric-and-does-a-power-bi-analyst-need-to-care-yet</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/what-is-microsoft-fabric-and-does-a-power-bi-analyst-need-to-care-yet</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Microsoft folded Power BI into something called Fabric -- here&apos;s what actually changed for an analyst who just wants to build reports, and what you can safely ignore for now.</description>
+  </item>
+  <item>
     <title>Adding Skeleton Loading Screens for Embedded Charts in Your React Blog</title>
     <link>https://blog-website-navy-one.vercel.app/blog/adding-skeleton-loading-screens-for-embedded-charts-in-your-react-blog</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/adding-skeleton-loading-screens-for-embedded-charts-in-your-react-blog</guid>

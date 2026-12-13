@@ -437,6 +437,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/building-a-customer-retention-cohort-table-in-excel</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/building-a-data-dictionary-tab-in-excel-so-handoffs-dont-need-a-meeting</loc>
     <lastmod>2026-11-09</lastmod>
     <priority>0.7</priority>
@@ -674,6 +679,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/choosing-a-categorical-sequential-or-diverging-color-palette-for-powerpoint-data-charts</loc>
     <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/choosing-a-light-or-dark-background-for-a-data-deck-based-on-where-youll-present-it</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2642,6 +2652,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/understanding-the-dom-a-data-analysts-guide-to-how-a-web-page-updates-without-a-full-reload</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/unpivoting-data-in-power-query-turning-wide-crosstab-reports-into-a-proper-data-table</loc>
     <lastmod>2026-08-14</lastmod>
     <priority>0.7</priority>
@@ -2979,6 +2994,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/websockets-explained-getting-live-updating-data-into-a-dashboard-without-polling</loc>
     <lastmod>2026-11-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/what-is-microsoft-fabric-and-does-a-power-bi-analyst-need-to-care-yet</loc>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
