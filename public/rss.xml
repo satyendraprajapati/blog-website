@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Adding a DRAFT or CONFIDENTIAL Watermark to Every Slide of a PowerPoint Data Deck with the Slide Master</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/adding-a-draft-or-confidential-watermark-to-every-slide-of-a-powerpoint-data-deck-with-the-slide-master</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/adding-a-draft-or-confidential-watermark-to-every-slide-of-a-powerpoint-data-deck-with-the-slide-master</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Stamping a DRAFT or CONFIDENTIAL watermark across every slide of a data deck in one place, instead of pasting a text box onto each slide by hand.</description>
+  </item>
+  <item>
+    <title>Customizing Excel&apos;s Quick Access Toolbar and Ribbon to Speed Up Building Reports</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/customizing-excels-quick-access-toolbar-and-ribbon-to-speed-up-building-reports</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/customizing-excels-quick-access-toolbar-and-ribbon-to-speed-up-building-reports</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Pinning the commands you actually use to Excel&apos;s Quick Access Toolbar and a custom ribbon tab, and carrying that setup to a new machine instead of rebuilding it.</description>
+  </item>
+  <item>
+    <title>DAX PREVIOUSYEAR, PREVIOUSMONTH, and PREVIOUSQUARTER: Simple Period-Over-Period Shortcuts</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-previousyear-previousmonth-and-previousquarter-simple-period-over-period-shortcuts</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-previousyear-previousmonth-and-previousquarter-simple-period-over-period-shortcuts</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>When a comparison is just &apos;this period vs. the one right before it,&apos; these three one-argument DAX functions are faster to write and read than DATEADD or PARALLELPERIOD.</description>
+  </item>
+  <item>
+    <title>Using the Page Visibility API to Pause Expensive Chart Animations and Polling When the Tab Isn&apos;t Active</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-the-page-visibility-api-to-pause-expensive-chart-animations-and-polling-when-the-tab-isnt-active</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-the-page-visibility-api-to-pause-expensive-chart-animations-and-polling-when-the-tab-isnt-active</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Detecting when a browser tab is backgrounded with the Page Visibility API, so a dashboard&apos;s chart animations and data polling stop burning CPU and battery when nobody&apos;s looking at it.</description>
+  </item>
+  <item>
     <title>Building a Customer Retention Cohort Table in Excel</title>
     <link>https://blog-website-navy-one.vercel.app/blog/building-a-customer-retention-cohort-table-in-excel</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/building-a-customer-retention-cohort-table-in-excel</guid>

@@ -77,6 +77,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/adding-a-draft-or-confidential-watermark-to-every-slide-of-a-powerpoint-data-deck-with-the-slide-master</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/adding-a-favicon-and-web-app-manifest-to-your-react-blog</loc>
     <lastmod>2026-08-16</lastmod>
     <priority>0.7</priority>
@@ -802,6 +807,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/customizing-excels-quick-access-toolbar-and-ribbon-to-speed-up-building-reports</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/customizing-the-quick-access-toolbar-and-ribbon-in-powerpoint-to-speed-up-building-data-decks</loc>
     <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
@@ -924,6 +934,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-path-and-pathitem-flattening-a-parent-child-hierarchy-in-power-bi</loc>
     <lastmod>2026-09-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/dax-previousyear-previousmonth-and-previousquarter-simple-period-over-period-shortcuts</loc>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2924,6 +2939,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-the-clipboard-api-to-add-a-copy-table-as-csv-button-to-your-react-blogs-data-tables</loc>
     <lastmod>2026-11-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-the-page-visibility-api-to-pause-expensive-chart-animations-and-polling-when-the-tab-isnt-active</loc>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
