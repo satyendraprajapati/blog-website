@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Choosing the Right Slide Transition and Timing for a Professional, Not Distracting, Data Deck</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/choosing-the-right-slide-transition-and-timing-for-a-professional-not-distracting-data-deck</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/choosing-the-right-slide-transition-and-timing-for-a-professional-not-distracting-data-deck</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Most of PowerPoint&apos;s transition gallery is wrong for a data deck -- here&apos;s which transitions actually hold up in front of stakeholders and how to time them.</description>
+  </item>
+  <item>
+    <title>DAX&apos;s New RANK Function: Simpler Ranking With ORDERBY and PARTITIONBY (and How It Differs From RANKX)</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/daxs-new-rank-function-simpler-ranking-with-orderby-and-partitionby-and-how-it-differs-from-rankx</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/daxs-new-rank-function-simpler-ranking-with-orderby-and-partitionby-and-how-it-differs-from-rankx</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Power BI&apos;s newer RANK function ranks rows with ORDERBY and PARTITIONBY instead of a table expression, and it changes how ties are handled by default.</description>
+  </item>
+  <item>
+    <title>Fetching and Caching Dashboard Data with TanStack Query Instead of useEffect</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/fetching-and-caching-dashboard-data-with-tanstack-query-instead-of-useeffect</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/fetching-and-caching-dashboard-data-with-tanstack-query-instead-of-useeffect</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A hand-rolled useEffect fetch works until a dashboard needs caching, refetching, and loading states for more than one panel -- TanStack Query handles all three for free.</description>
+  </item>
+  <item>
+    <title>Using Color Scales in Excel Conditional Formatting to Build a Heatmap Report</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-color-scales-in-excel-conditional-formatting-to-build-a-heatmap-report</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-color-scales-in-excel-conditional-formatting-to-build-a-heatmap-report</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Color Scales turn a grid of plain numbers into a heatmap a stakeholder can read in two seconds, without data bars, icon sets, or a single formula.</description>
+  </item>
+  <item>
     <title>Adding a DRAFT or CONFIDENTIAL Watermark to Every Slide of a PowerPoint Data Deck with the Slide Master</title>
     <link>https://blog-website-navy-one.vercel.app/blog/adding-a-draft-or-confidential-watermark-to-every-slide-of-a-powerpoint-data-deck-with-the-slide-master</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/adding-a-draft-or-confidential-watermark-to-every-slide-of-a-powerpoint-data-deck-with-the-slide-master</guid>

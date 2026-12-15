@@ -717,6 +717,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/choosing-the-right-slide-transition-and-timing-for-a-professional-not-distracting-data-deck</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/circular-references-and-iterative-calculation-in-excel</loc>
     <lastmod>2026-09-05</lastmod>
     <priority>0.7</priority>
@@ -999,6 +1004,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-variables-var-writing-measures-that-are-easier-to-read-and-debug</loc>
     <lastmod>2026-07-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/daxs-new-rank-function-simpler-ranking-with-orderby-and-partitionby-and-how-it-differs-from-rankx</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1429,6 +1439,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/faking-a-sparkline-inside-a-powerpoint-table-cell-with-a-tiny-line-shape</loc>
     <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/fetching-and-caching-dashboard-data-with-tanstack-query-instead-of-useeffect</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2689,6 +2704,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-browser-devtools-to-find-the-hidden-api-behind-a-website-no-scraping-library-needed</loc>
     <lastmod>2026-09-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-color-scales-in-excel-conditional-formatting-to-build-a-heatmap-report</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
