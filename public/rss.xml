@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Building a Marimekko (Variable-Width Column) Chart Natively in PowerPoint to Show Two Dimensions of Data at Once</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/building-a-marimekko-variable-width-column-chart-natively-in-powerpoint-to-show-two-dimensions-of-data-at-once</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/building-a-marimekko-variable-width-column-chart-natively-in-powerpoint-to-show-two-dimensions-of-data-at-once</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A Marimekko chart encodes both share-of-total and segment size in one view, and you can fake one convincingly in PowerPoint with nothing but stacked bars and careful column widths.</description>
+  </item>
+  <item>
+    <title>Excel&apos;s Implicit Intersection Operator (@): Why It Shows Up in Your Formulas</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-implicit-intersection-operator-why-shows-up-in-your-formulas</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-implicit-intersection-operator-why-shows-up-in-your-formulas</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The @ symbol Excel sometimes inserts into a formula isn&apos;t a typo or a mistake — it&apos;s a leftover behavior from pre-dynamic-array Excel that can quietly break a formula meant to spill.</description>
+  </item>
+  <item>
+    <title>Unpivoting Wide Excel Exports in Power Query: Turning Monthly Columns Into Rows Power BI Can Actually Use</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/unpivoting-wide-excel-exports-in-power-query-turning-monthly-columns-into-rows-power-bi-can-actually-use</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/unpivoting-wide-excel-exports-in-power-query-turning-monthly-columns-into-rows-power-bi-can-actually-use</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Most finance and ops exports land in Power BI as one column per month — Unpivot Columns in Power Query turns that wide layout into the tall, relational shape DAX needs.</description>
+  </item>
+  <item>
+    <title>Using Chrome DevTools&apos; Network Tab to Diagnose a Slow-Loading Dashboard</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-chrome-devtools-network-tab-to-diagnose-a-slow-loading-dashboard</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-chrome-devtools-network-tab-to-diagnose-a-slow-loading-dashboard</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A data analyst&apos;s guide to reading the browser&apos;s Network tab so you can tell whether a slow dashboard is a backend problem, a big file, or just a bad connection.</description>
+  </item>
+  <item>
     <title>Choosing the Right Slide Transition and Timing for a Professional, Not Distracting, Data Deck</title>
     <link>https://blog-website-navy-one.vercel.app/blog/choosing-the-right-slide-transition-and-timing-for-a-professional-not-distracting-data-deck</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/choosing-the-right-slide-transition-and-timing-for-a-professional-not-distracting-data-deck</guid>
