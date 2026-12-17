@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Cleaning Inconsistent Text Casing in Excel: UPPER, LOWER, PROPER, and When Each One Breaks</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/cleaning-inconsistent-text-casing-in-excel-upper-lower-proper-and-when-each-one-breaks</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/cleaning-inconsistent-text-casing-in-excel-upper-lower-proper-and-when-each-one-breaks</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>UPPER, LOWER, and PROPER fix most casing inconsistencies in imported data, but PROPER&apos;s naive word-by-word logic mangles names and codes in predictable ways worth knowing before you trust it.</description>
+  </item>
+  <item>
+    <title>Power BI vs. Tableau for Data Analysts: What Actually Transfers and What Doesn&apos;t</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bi-vs-tableau-for-data-analysts-what-actually-transfers-and-what-doesnt</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bi-vs-tableau-for-data-analysts-what-actually-transfers-and-what-doesnt</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>An analyst moving between Power BI and Tableau carries over most of their thinking about data modeling and visual design -- the friction is almost entirely in how each tool&apos;s calculation engine handles filter context.</description>
+  </item>
+  <item>
+    <title>Using PowerPoint&apos;s Image Creator to Generate Custom Background Art for a Data Deck Without Stock Photos</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-image-creator-to-generate-custom-background-art-for-a-data-deck-without-stock-photos</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-image-creator-to-generate-custom-background-art-for-a-data-deck-without-stock-photos</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Image Creator generates original section-divider and title-slide art from a text prompt, which solves a different problem than PowerPoint&apos;s built-in stock photo library: a visual nobody else&apos;s deck already has.</description>
+  </item>
+  <item>
+    <title>When to Migrate Your Data Portfolio From Vite to Astro for Better SEO (and When Not To)</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/when-to-migrate-your-data-portfolio-from-vite-to-astro-for-better-seo-and-when-not-to</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/when-to-migrate-your-data-portfolio-from-vite-to-astro-for-better-seo-and-when-not-to</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A plain Vite + React blog ships every post as client-rendered JavaScript -- Astro renders pages to static HTML by default, which matters for search traffic but isn&apos;t worth a rewrite for every portfolio site.</description>
+  </item>
+  <item>
     <title>Building a Marimekko (Variable-Width Column) Chart Natively in PowerPoint to Show Two Dimensions of Data at Once</title>
     <link>https://blog-website-navy-one.vercel.app/blog/building-a-marimekko-variable-width-column-chart-natively-in-powerpoint-to-show-two-dimensions-of-data-at-once</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/building-a-marimekko-variable-width-column-chart-natively-in-powerpoint-to-show-two-dimensions-of-data-at-once</guid>

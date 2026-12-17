@@ -732,6 +732,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/cleaning-inconsistent-text-casing-in-excel-upper-lower-proper-and-when-each-one-breaks</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/cleaning-messy-text-data-in-excel-trim-textsplit-and-substitute</loc>
     <lastmod>2026-07-23</lastmod>
     <priority>0.7</priority>
@@ -2077,6 +2082,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-vs-tableau-for-data-analysts-what-actually-transfers-and-what-doesnt</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-what-if-parameters-for-scenario-analysis</loc>
     <lastmod>2026-07-21</lastmod>
     <priority>0.7</priority>
@@ -2887,6 +2897,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-image-creator-to-generate-custom-background-art-for-a-data-deck-without-stock-photos</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-ink-equation-tool-to-add-statistical-formulas-to-a-data-slide</loc>
     <lastmod>2026-10-05</lastmod>
     <priority>0.7</priority>
@@ -3069,6 +3084,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/when-native-charts-arent-enough-a-look-at-data-focused-powerpoint-add-ins-like-think-cell</loc>
     <lastmod>2026-10-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/when-to-migrate-your-data-portfolio-from-vite-to-astro-for-better-seo-and-when-not-to</loc>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
