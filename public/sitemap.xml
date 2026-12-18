@@ -1392,6 +1392,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-subtotal-command-automatically-inserting-group-totals-in-sorted-data</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-text-function-formatting-numbers-and-dates-inside-a-formula-string</loc>
     <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
@@ -1482,6 +1487,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/fixing-a-powerpoint-chart-thats-plotting-the-wrong-axis-with-switch-row-column-and-select-data</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/fixing-numbers-stored-as-text-in-excel-value-numbervalue-and-the-green-triangle</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.7</priority>
@@ -1494,6 +1504,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/fixing-screen-reader-reading-order-on-complex-data-slides-in-powerpoint</loc>
     <lastmod>2026-09-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/fluid-typography-in-tailwind-using-css-clamp-so-your-blogs-text-scales-without-breakpoints</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2194,6 +2209,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-personalize-this-visual-letting-viewers-change-a-chart-type-without-editing-the-report</loc>
     <lastmod>2026-09-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-power-automate-visual-triggering-a-flow-from-inside-a-report</loc>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
