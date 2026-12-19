@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Grouping Worksheet Tabs in Excel to Edit or Format Multiple Sheets at Once</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/grouping-worksheet-tabs-in-excel-to-edit-or-format-multiple-sheets-at-once</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/grouping-worksheet-tabs-in-excel-to-edit-or-format-multiple-sheets-at-once</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A quick way to apply the same formula, formatting, or print setup to several identically-structured sheets in one pass, instead of repeating the work tab by tab.</description>
+  </item>
+  <item>
+    <title>JavaScript&apos;s map, filter, and reduce: The Excel Formula Equivalents Every Data Analyst Already Knows</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/javascripts-map-filter-and-reduce-the-excel-formula-equivalents-every-data-analyst-already-knows</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/javascripts-map-filter-and-reduce-the-excel-formula-equivalents-every-data-analyst-already-knows</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Three JavaScript array methods that do exactly what SORT, FILTER, and SUMIFS already do in your head — just written for a browser instead of a spreadsheet.</description>
+  </item>
+  <item>
+    <title>Power BI&apos;s Visual Header Icons: Focus Mode, Pin to Dashboard, and What Each One Actually Does</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bis-visual-header-icons-focus-mode-pin-to-dashboard-and-what-each-one-actually-does</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-visual-header-icons-focus-mode-pin-to-dashboard-and-what-each-one-actually-does</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A tour of the small icon row that appears when you hover over a Power BI visual, and when each one is actually worth clicking.</description>
+  </item>
+  <item>
+    <title>Using PowerPoint&apos;s Notes Page View to Print a Leave-Behind With Full Analysis Notes Under Each Slide</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-notes-page-view-to-print-a-leave-behind-with-full-analysis-notes-under-each-slide</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-notes-page-view-to-print-a-leave-behind-with-full-analysis-notes-under-each-slide</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A print layout built into PowerPoint that puts your full written analysis underneath each slide thumbnail, for stakeholders who need more than the slide alone.</description>
+  </item>
+  <item>
     <title>Excel&apos;s Subtotal Command: Automatically Inserting Group Totals in Sorted Data</title>
     <link>https://blog-website-navy-one.vercel.app/blog/excels-subtotal-command-automatically-inserting-group-totals-in-sorted-data</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/excels-subtotal-command-automatically-inserting-group-totals-in-sorted-data</guid>
