@@ -842,6 +842,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/dax-allnoblankrow-excluding-the-hidden-blank-row-a-mismatched-relationship-adds-to-a-table</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-basics-countrows-distinctcount-and-sameperiodlastyear-explained</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.7</priority>
@@ -1329,6 +1334,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-go-to-special-selecting-blanks-visible-cells-and-formulas-without-scrolling</loc>
     <lastmod>2026-10-18</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-hyperlink-function-building-a-clickable-table-of-contents-for-multi-sheet-workbooks</loc>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2432,6 +2442,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/reliably-firing-a-post-read-to-the-end-analytics-event-when-a-reader-closes-the-tab-with-navigator-sendbeacon</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/removing-chart-junk-decluttering-data-labels-gridlines-and-legends-in-powerpoint</loc>
     <lastmod>2026-08-02</lastmod>
     <priority>0.7</priority>
@@ -2714,6 +2729,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/typing-statistical-notation-and-greek-symbols-in-powerpoint-with-the-equation-editor-no-ink-required</loc>
     <lastmod>2026-10-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/typing-trend-arrows-and-delta-symbols-directly-into-powerpoint-text-without-icons-or-shapes</loc>
+    <lastmod>2026-12-20</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
