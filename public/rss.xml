@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Building a Native Stock Chart in PowerPoint to Show a KPI&apos;s Range, Not Just a Single Point</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <description>PowerPoint&apos;s Stock chart type, borrowed from Excel, plots a high-low-close range per category -- a native fit for showing a KPI&apos;s min, max, and actual value without faking it with error bars.</description>
+  </item>
+  <item>
+    <title>Excel PivotTable Report Layouts: Compact, Outline, and Tabular (and Why Repeat Item Labels Matters)</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excel-pivottable-report-layouts-compact-outline-and-tabular-and-why-repeat-item-labels-matters</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excel-pivottable-report-layouts-compact-outline-and-tabular-and-why-repeat-item-labels-matters</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The three report layout options under a PivotTable&apos;s Design tab change how row fields are arranged and labeled -- and only one of them produces a flat table another formula or chart can actually use.</description>
+  </item>
+  <item>
+    <title>Power BI&apos;s New Card Visual: Callout Values and Modifiers Without a DAX Workaround</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bis-new-card-visual-callout-values-and-modifiers-without-a-dax-workaround</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-new-card-visual-callout-values-and-modifiers-without-a-dax-workaround</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The redesigned Card visual replaces the old single-number tile with a layout of callout value, label, and up to four smaller modifier fields -- covering a lot of what analysts used to fake with multiple cards or a KPI visual.</description>
+  </item>
+  <item>
+    <title>Speeding Up First Paint on Your React Blog with preconnect and dns-prefetch Resource Hints</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/speeding-up-first-paint-on-your-react-blog-with-preconnect-and-dns-prefetch-resource-hints</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/speeding-up-first-paint-on-your-react-blog-with-preconnect-and-dns-prefetch-resource-hints</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A blog post embedding Google Fonts, Plausible analytics, and a Giscus comment iframe makes three separate cross-origin connections the browser doesn&apos;t know about until it parses far enough to find them -- resource hints tell it to start early.</description>
+  </item>
+  <item>
     <title>DAX ALLNOBLANKROW: Excluding the Hidden Blank Row a Mismatched Relationship Adds to a Table</title>
     <link>https://blog-website-navy-one.vercel.app/blog/dax-allnoblankrow-excluding-the-hidden-blank-row-a-mismatched-relationship-adds-to-a-table</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/dax-allnoblankrow-excluding-the-hidden-blank-row-a-mismatched-relationship-adds-to-a-table</guid>

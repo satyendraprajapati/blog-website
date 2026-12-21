@@ -517,6 +517,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/building-a-one-slide-executive-summary-that-stakeholders-can-read-without-opening-the-full-deck</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
@@ -1194,6 +1199,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excel-pivottable-calculated-fields-and-calculated-items-adding-logic-without-a-helper-column</loc>
     <lastmod>2026-08-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excel-pivottable-report-layouts-compact-outline-and-tabular-and-why-repeat-item-labels-matters</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2222,6 +2232,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-new-card-visual-callout-values-and-modifiers-without-a-dax-workaround</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-on-premises-data-gateway-connecting-cloud-reports-to-local-data</loc>
     <lastmod>2026-10-16</lastmod>
     <priority>0.7</priority>
@@ -2599,6 +2614,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/speaker-notes-and-presenter-view-delivering-a-data-presentation-without-reading-your-slides</loc>
     <lastmod>2026-07-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/speeding-up-first-paint-on-your-react-blog-with-preconnect-and-dns-prefetch-resource-hints</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
