@@ -1762,6 +1762,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/matrix-vs-table-visual-in-power-bi-choosing-the-right-one-for-hierarchical-and-flat-data</loc>
     <lastmod>2026-10-30</lastmod>
     <priority>0.7</priority>
@@ -2722,6 +2727,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/troubleshooting-a-failed-power-bi-refresh-reading-the-refresh-history-error-messages</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/turning-a-jupyter-notebook-into-a-shareable-static-web-page-with-nbconvert</loc>
     <lastmod>2026-10-06</lastmod>
     <priority>0.7</priority>
@@ -2734,6 +2744,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/turning-a-python-data-analysis-script-into-a-shareable-web-app-with-streamlit</loc>
     <lastmod>2026-08-17</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/turning-hand-drawn-sketches-into-clean-shapes-and-tables-in-powerpoint-with-ink-to-shape-and-ink-to-table</loc>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2764,6 +2779,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/understanding-cors-errors-why-your-browser-blocks-that-api-call-a-data-analysts-guide</loc>
     <lastmod>2026-11-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/understanding-jwts-whats-inside-the-token-your-dashboard-api-sends</loc>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

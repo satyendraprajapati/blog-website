@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Mastering Excel&apos;s AutoFilter Dropdowns Beyond the Basic Checkbox List</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The AutoFilter dropdown most analysts only use for checking and unchecking values actually hides text, number, and date-specific filters, a live search box, and color-based filtering.</description>
+  </item>
+  <item>
+    <title>Troubleshooting a Failed Power BI Refresh: Reading the Refresh History Error Messages</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/troubleshooting-a-failed-power-bi-refresh-reading-the-refresh-history-error-messages</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/troubleshooting-a-failed-power-bi-refresh-reading-the-refresh-history-error-messages</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A failed Power BI refresh almost always tells you exactly what went wrong in its Refresh History log -- here&apos;s how to read it and fix the four most common causes.</description>
+  </item>
+  <item>
+    <title>Turning Hand-Drawn Sketches into Clean Shapes and Tables in PowerPoint with Ink to Shape and Ink to Table</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/turning-hand-drawn-sketches-into-clean-shapes-and-tables-in-powerpoint-with-ink-to-shape-and-ink-to-table</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/turning-hand-drawn-sketches-into-clean-shapes-and-tables-in-powerpoint-with-ink-to-shape-and-ink-to-table</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <description>PowerPoint can convert a rough hand-drawn box, arrow, or grid into a perfectly proportioned native shape or table, which is a much faster way to sketch a data slide layout live.</description>
+  </item>
+  <item>
+    <title>Understanding JWTs: What&apos;s Inside the Token Your Dashboard API Sends</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/understanding-jwts-whats-inside-the-token-your-dashboard-api-sends</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/understanding-jwts-whats-inside-the-token-your-dashboard-api-sends</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A JSON Web Token looks like gibberish but is actually three readable, unencrypted chunks of JSON -- here&apos;s how to decode one and why that changes where you should (and shouldn&apos;t) store it.</description>
+  </item>
+  <item>
     <title>Building a Native Stock Chart in PowerPoint to Show a KPI&apos;s Range, Not Just a Single Point</title>
     <link>https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/building-a-native-stock-chart-in-powerpoint-to-show-a-kpis-range-not-just-a-single-point</guid>
