@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>CORREL and COVARIANCE.P: Measuring How Two Metrics Move Together in Excel</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <description>How to use Excel&apos;s CORREL and COVARIANCE.P formulas to quantify the relationship between two variables, and why correlation is usually the one to report.</description>
+  </item>
+  <item>
+    <title>Power BI&apos;s Auto Date/Time Setting: Why It&apos;s Quietly Bloating Your Model (and How to Turn It Off)</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bis-auto-date-time-setting-why-its-quietly-bloating-your-model-and-how-to-turn-it-off</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-auto-date-time-setting-why-its-quietly-bloating-your-model-and-how-to-turn-it-off</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Power BI secretly builds a hidden date table for every date column you import, and on a model with more than a couple of date fields that adds up fast — here&apos;s how to switch it off and what breaks if you do it carelessly.</description>
+  </item>
+  <item>
+    <title>PowerPoint&apos;s Animation Painter: Copying an Animation&apos;s Timing and Trigger to Every Chart in a Data Deck</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/powerpoints-animation-painter-copying-an-animations-timing-and-trigger-to-every-chart-in-a-data-deck</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/powerpoints-animation-painter-copying-an-animations-timing-and-trigger-to-every-chart-in-a-data-deck</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A lesser-known sibling of Format Painter that copies an object&apos;s entire animation setup — effect, timing, and trigger — instead of just its formatting.</description>
+  </item>
+  <item>
+    <title>Using the Native HTML dialog Element for an Accessible Modal in Your React Data Dashboard</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-the-native-html-dialog-element-for-an-accessible-modal-in-your-react-data-dashboard</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-the-native-html-dialog-element-for-an-accessible-modal-in-your-react-data-dashboard</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The browser has shipped a built-in, accessible modal element for years — here&apos;s how to use dialog instead of reaching for a modal library the next time a chart needs a details popup.</description>
+  </item>
+  <item>
     <title>Mastering Excel&apos;s AutoFilter Dropdowns Beyond the Basic Checkbox List</title>
     <link>https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/mastering-excels-autofilter-dropdowns-beyond-the-basic-checkbox-list</guid>

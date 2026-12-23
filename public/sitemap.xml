@@ -787,6 +787,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/correlation-vs-causation-for-data-analysts</loc>
     <lastmod>2026-07-24</lastmod>
     <priority>0.7</priority>
@@ -2162,6 +2167,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-auto-date-time-setting-why-its-quietly-bloating-your-model-and-how-to-turn-it-off</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-automatic-page-refresh-keeping-a-live-dashboard-current-without-a-scheduled-refresh</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.7</priority>
@@ -2349,6 +2359,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/powerpoints-align-distribute-and-smart-guides-for-pixel-perfect-data-slide-layouts</loc>
     <lastmod>2026-08-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/powerpoints-animation-painter-copying-an-animations-timing-and-trigger-to-every-chart-in-a-data-deck</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3094,6 +3109,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-the-clipboard-api-to-add-a-copy-table-as-csv-button-to-your-react-blogs-data-tables</loc>
     <lastmod>2026-11-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-the-native-html-dialog-element-for-an-accessible-modal-in-your-react-data-dashboard</loc>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
