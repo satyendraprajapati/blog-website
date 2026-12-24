@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>A Pre-Presentation Checklist for Data Decks: What to Check Before You Present</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The quick technical pass worth doing before a data deck goes in front of stakeholders, beyond a spell check.</description>
+  </item>
+  <item>
+    <title>Excel Interview Questions Data Analysts Actually Get Asked (and How to Answer Them)</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excel-interview-questions-data-analysts-actually-get-asked</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excel-interview-questions-data-analysts-actually-get-asked</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The conceptual Excel questions that come up in data analyst interviews more often than any specific formula syntax.</description>
+  </item>
+  <item>
+    <title>Promises and Async/Await Explained for Data Analysts Calling APIs in JavaScript</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/promises-and-async-await-explained-for-data-analysts-calling-apis-in-javascript</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/promises-and-async-await-explained-for-data-analysts-calling-apis-in-javascript</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Why an API call in JavaScript doesn&apos;t return data right away, and what `async`/`await` actually does about it.</description>
+  </item>
+  <item>
+    <title>Using Power BI&apos;s Enter Data Feature to Build Quick Lookup and Mapping Tables Without Power Query</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-power-bis-enter-data-feature-to-build-quick-lookup-and-mapping-tables</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-power-bis-enter-data-feature-to-build-quick-lookup-and-mapping-tables</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A fast way to add small reference tables — region groupings, color codes, status labels — directly inside Power BI Desktop, no source file required.</description>
+  </item>
+  <item>
     <title>CORREL and COVARIANCE.P: Measuring How Two Metrics Move Together in Excel</title>
     <link>https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/correl-and-covariance-p-measuring-how-two-metrics-move-together-in-excel</guid>

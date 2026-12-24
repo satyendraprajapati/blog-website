@@ -22,6 +22,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/absolute-vs-relative-cell-references-in-excel-and-the-f4-key-shortcut</loc>
     <lastmod>2026-10-31</lastmod>
     <priority>0.7</priority>
@@ -1164,6 +1169,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excel-ifs-and-switch-cleaner-alternatives-to-nested-if</loc>
     <lastmod>2026-08-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excel-interview-questions-data-analysts-actually-get-asked</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2412,6 +2422,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/promises-and-async-await-explained-for-data-analysts-calling-apis-in-javascript</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/protecting-excel-workbooks-and-worksheets-for-handoff-locking-formulas-while-keeping-inputs-editable</loc>
     <lastmod>2026-09-06</lastmod>
     <priority>0.7</priority>
@@ -2944,6 +2959,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-power-automate-to-build-a-weekly-powerpoint-status-deck-from-an-excel-tracker</loc>
     <lastmod>2026-11-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-power-bis-enter-data-feature-to-build-quick-lookup-and-mapping-tables</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
