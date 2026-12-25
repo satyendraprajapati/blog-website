@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>DAX WINDOW, OFFSET, and INDEX: New Functions for Getting a Specific Row Without RANKX</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-window-offset-and-index-new-functions-for-getting-a-specific-row-without-rankx</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-window-offset-and-index-new-functions-for-getting-a-specific-row-without-rankx</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>DAX&apos;s newer window functions pull a specific row — the previous one, the third one, a whole slice — directly, without building a ranking measure first.</description>
+  </item>
+  <item>
+    <title>Excel&apos;s SKEW, KURT, and STANDARDIZE: Measuring Distribution Shape Beyond Average and Spread</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-skew-kurt-and-standardize-measuring-distribution-shape-beyond-average-and-spread</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-skew-kurt-and-standardize-measuring-distribution-shape-beyond-average-and-spread</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>AVERAGE and STDEV tell you the center and spread of a dataset, but SKEW, KURT, and STANDARDIZE tell you its shape — and shape is what breaks naive assumptions.</description>
+  </item>
+  <item>
+    <title>PowerPoint&apos;s Paste Options: Keep Source Formatting vs. Use Destination Theme When Reusing Slides and Charts</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/powerpoints-paste-options-keep-source-formatting-vs-use-destination-theme-when-reusing-slides-and-charts</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/powerpoints-paste-options-keep-source-formatting-vs-use-destination-theme-when-reusing-slides-and-charts</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The small paste-options icon that pops up after every copy/paste in PowerPoint controls whether a reused chart matches its new deck or quietly drags its old formatting along with it.</description>
+  </item>
+  <item>
+    <title>React.memo, useMemo, and useCallback: Preventing Unnecessary Re-Renders in a Data Dashboard</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/react-memo-usememo-and-usecallback-preventing-unnecessary-re-renders-in-a-data-dashboard</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/react-memo-usememo-and-usecallback-preventing-unnecessary-re-renders-in-a-data-dashboard</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>When one filter change re-renders every chart on the page, the fix is usually one of three memoization tools — and knowing which one actually applies.</description>
+  </item>
+  <item>
     <title>A Pre-Presentation Checklist for Data Decks: What to Check Before You Present</title>
     <link>https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/a-pre-presentation-checklist-for-data-decks</guid>
