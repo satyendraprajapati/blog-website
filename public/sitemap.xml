@@ -1467,6 +1467,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-wraprows-and-wrapcols-turning-a-flat-list-into-a-grid-without-dragging-a-formula</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-xmatch-function-a-more-flexible-replacement-for-match-in-lookup-formulas</loc>
     <lastmod>2026-10-15</lastmod>
     <priority>0.7</priority>
@@ -2212,6 +2217,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-dynamic-m-query-parameters-pushing-slicer-selections-into-a-directquery-source</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-edit-interactions-controlling-whether-one-visual-filters-highlights-or-ignores-another</loc>
     <lastmod>2026-10-01</lastmod>
     <priority>0.7</priority>
@@ -2752,6 +2762,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/the-resize-observer-api-resizing-dashboard-charts-without-a-window-resize-listener</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/tracking-a-data-decks-source-and-refresh-date-with-powerpoints-custom-document-properties</loc>
     <lastmod>2026-10-24</lastmod>
     <priority>0.7</priority>
@@ -3034,6 +3049,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-eyedropper-tool-to-match-chart-colors-to-your-brand-palette</loc>
     <lastmod>2026-09-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-find-and-replace-to-update-a-metric-name-across-an-entire-data-deck</loc>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
