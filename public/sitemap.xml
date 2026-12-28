@@ -787,6 +787,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/connecting-excel-to-a-sql-database-with-power-query-instead-of-csv-exports</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/connecting-to-power-bis-xmla-endpoint-managing-a-dataset-from-ssms-or-tabular-editor</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
@@ -859,6 +864,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-addcolumns-and-generate-building-a-virtual-table-inside-a-measure</loc>
     <lastmod>2026-10-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/dax-allcrossfiltered-clearing-relationship-filters-even-all-cant-reach</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1784,6 +1794,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/localstorage-vs-sessionstorage-vs-cookies-choosing-the-right-browser-storage-for-a-data-portfolio-site</loc>
     <lastmod>2026-11-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/looping-through-a-paginated-api-without-getting-rate-limited-a-reusable-pattern-for-data-analysts</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3149,6 +3164,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-slide-sorter-view-to-reorganize-a-long-data-deck-fast</loc>
     <lastmod>2026-10-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-smart-lookup-to-define-a-metric-or-term-without-leaving-your-slide</loc>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

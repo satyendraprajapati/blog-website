@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Connecting Excel to a SQL Database with Power Query Instead of CSV Exports</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/connecting-excel-to-a-sql-database-with-power-query-instead-of-csv-exports</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/connecting-excel-to-a-sql-database-with-power-query-instead-of-csv-exports</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Skip the daily CSV export habit and connect Excel straight to a SQL Server database with Power Query, filters and all, so your report refreshes instead of going stale.</description>
+  </item>
+  <item>
+    <title>DAX ALLCROSSFILTERED: Clearing Relationship Filters Even ALL() Can&apos;t Reach</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-allcrossfiltered-clearing-relationship-filters-even-all-cant-reach</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-allcrossfiltered-clearing-relationship-filters-even-all-cant-reach</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>ALL() clears filters on the table you name, but a bi-directional relationship can keep pulling filters back in from somewhere else — ALLCROSSFILTERED removes those too.</description>
+  </item>
+  <item>
+    <title>Looping Through a Paginated API Without Getting Rate-Limited: A Reusable Pattern for Data Analysts</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/looping-through-a-paginated-api-without-getting-rate-limited-a-reusable-pattern-for-data-analysts</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/looping-through-a-paginated-api-without-getting-rate-limited-a-reusable-pattern-for-data-analysts</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>A small, reusable Python loop that pulls every page of a paginated API&apos;s results while backing off automatically when it gets a 429.</description>
+  </item>
+  <item>
+    <title>Using PowerPoint&apos;s Smart Lookup to Define a Metric or Term Without Leaving Your Slide</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-smart-lookup-to-define-a-metric-or-term-without-leaving-your-slide</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-smart-lookup-to-define-a-metric-or-term-without-leaving-your-slide</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <description>PowerPoint&apos;s built-in Smart Lookup pane pulls up a definition, image, or web result for a highlighted term right next to your slide, no browser tab required.</description>
+  </item>
+  <item>
     <title>Building a Bar Chart Race Animation in PowerPoint with the Morph Transition</title>
     <link>https://blog-website-navy-one.vercel.app/blog/building-a-bar-chart-race-animation-in-powerpoint-with-the-morph-transition</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/building-a-bar-chart-race-animation-in-powerpoint-with-the-morph-transition</guid>
