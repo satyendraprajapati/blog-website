@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>DAX AVERAGEX, MINX, and MAXX: The SUMX Siblings Most Analysts Skip</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/dax-averagex-minx-and-maxx-the-sumx-siblings-most-analysts-skip</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/dax-averagex-minx-and-maxx-the-sumx-siblings-most-analysts-skip</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <description>SUMX gets all the attention as the row-by-row iterator in DAX, but AVERAGEX, MINX, and MAXX solve a set of everyday analyst questions that AVERAGE, MIN, and MAX alone get wrong.</description>
+  </item>
+  <item>
+    <title>Power Query&apos;s Column From Examples: Writing Transformation Logic by Showing Excel the Output</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-querys-column-from-examples-writing-transformation-logic-by-showing-excel-the-output</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-querys-column-from-examples-writing-transformation-logic-by-showing-excel-the-output</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Power Query&apos;s Column From Examples feature writes the M transformation logic for you once you type a few rows of the output you want, which is often faster than building TEXTSPLIT or nested text formulas by hand.</description>
+  </item>
+  <item>
+    <title>Styling Markdown Content with Tailwind&apos;s Typography Plugin So You&apos;re Not Hand-Styling Every Element</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/styling-markdown-content-with-tailwinds-typography-plugin-so-youre-not-hand-styling-every-element</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/styling-markdown-content-with-tailwinds-typography-plugin-so-youre-not-hand-styling-every-element</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Tailwind&apos;s utility-first approach fights you the moment react-markdown renders raw &lt;h2&gt;, &lt;ul&gt;, and &lt;blockquote&gt; tags with no classes attached — the official typography plugin fixes that with one class instead of dozens of manual overrides.</description>
+  </item>
+  <item>
+    <title>Using PowerPoint&apos;s Pen and Highlighter Tools to Annotate Data Live During a Presentation</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-pen-and-highlighter-tools-to-annotate-data-live-during-a-presentation</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-powerpoints-pen-and-highlighter-tools-to-annotate-data-live-during-a-presentation</guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    <description>PowerPoint&apos;s built-in pen, highlighter, and laser pointer let you circle an outlier or underline a KPI live in Slide Show mode, without opening a drawing app or breaking stride mid-readout.</description>
+  </item>
+  <item>
     <title>Connecting Excel to a SQL Database with Power Query Instead of CSV Exports</title>
     <link>https://blog-website-navy-one.vercel.app/blog/connecting-excel-to-a-sql-database-with-power-query-instead-of-csv-exports</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/connecting-excel-to-a-sql-database-with-power-query-instead-of-csv-exports</guid>
