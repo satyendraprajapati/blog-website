@@ -1072,6 +1072,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/deep-copying-filter-state-in-a-react-dashboard-with-structuredclone-instead-of-json-parse-json-stringify</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/deploying-your-data-portfolio-site-to-github-pages-instead-of-vercel</loc>
     <lastmod>2026-08-29</lastmod>
     <priority>0.7</priority>
@@ -2352,6 +2357,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-scatter-chart-play-axis-animating-how-a-metric-changes-over-time</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bis-show-items-with-no-data-keeping-empty-categories-visible</loc>
     <lastmod>2026-11-06</lastmod>
     <priority>0.7</priority>
@@ -2439,6 +2449,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/powerpoints-autofit-text-options-keeping-kpi-numbers-from-overflowing-a-data-slide</loc>
     <lastmod>2026-10-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/powerpoints-chart-styles-and-change-colors-galleries-restyling-a-data-chart-in-one-click</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -3194,6 +3209,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/using-presenter-coach-to-rehearse-a-data-readout-before-you-present-it</loc>
     <lastmod>2026-08-07</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/using-quartile-and-percentrank-to-rank-and-segment-performance-data-in-excel</loc>
+    <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

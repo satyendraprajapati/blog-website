@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Deep-Copying Filter State in a React Dashboard with structuredClone() Instead of JSON.parse(JSON.stringify())</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/deep-copying-filter-state-in-a-react-dashboard-with-structuredclone-instead-of-json-parse-json-stringify</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/deep-copying-filter-state-in-a-react-dashboard-with-structuredclone-instead-of-json-parse-json-stringify</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <description>structuredClone() is a built-in browser API that deep-copies nested filter objects correctly, without the silent data loss the classic JSON.parse(JSON.stringify()) trick causes on dates and other non-JSON values.</description>
+  </item>
+  <item>
+    <title>Power BI&apos;s Scatter Chart Play Axis: Animating How a Metric Changes Over Time</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bis-scatter-chart-play-axis-animating-how-a-metric-changes-over-time</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bis-scatter-chart-play-axis-animating-how-a-metric-changes-over-time</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <description>The Play Axis turns a static scatter chart into a frame-by-frame animation, so stakeholders can watch categories move across two metrics over time instead of comparing a grid of snapshots.</description>
+  </item>
+  <item>
+    <title>PowerPoint&apos;s Chart Styles and Change Colors Galleries: Restyling a Data Chart in One Click</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/powerpoints-chart-styles-and-change-colors-galleries-restyling-a-data-chart-in-one-click</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/powerpoints-chart-styles-and-change-colors-galleries-restyling-a-data-chart-in-one-click</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Before reaching for Format Painter or rebuilding a chart from scratch, the Chart Styles and Change Colors galleries on the Chart Design tab can fix most of what&apos;s wrong with a default Excel-pasted chart in two clicks.</description>
+  </item>
+  <item>
+    <title>Using QUARTILE and PERCENTRANK to Rank and Segment Performance Data in Excel</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/using-quartile-and-percentrank-to-rank-and-segment-performance-data-in-excel</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/using-quartile-and-percentrank-to-rank-and-segment-performance-data-in-excel</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    <description>QUARTILE and PERCENTRANK turn a flat list of scores into tiers and rankings, which is a faster and more defensible way to segment performance than eyeballing a sorted column.</description>
+  </item>
+  <item>
     <title>DAX AVERAGEX, MINX, and MAXX: The SUMX Siblings Most Analysts Skip</title>
     <link>https://blog-website-navy-one.vercel.app/blog/dax-averagex-minx-and-maxx-the-sumx-siblings-most-analysts-skip</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/dax-averagex-minx-and-maxx-the-sumx-siblings-most-analysts-skip</guid>
