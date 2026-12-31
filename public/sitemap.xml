@@ -347,6 +347,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/assigning-excel-macros-to-a-button-the-ribbon-or-a-keyboard-shortcut</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/auditing-and-fixing-accessibility-issues-on-your-react-blog-with-axe-devtools</loc>
     <lastmod>2026-08-20</lastmod>
     <priority>0.7</priority>
@@ -784,6 +789,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/conditional-formatting-in-excel-for-spotting-outliers-and-data-issues</loc>
     <lastmod>2026-07-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/conditional-formatting-rules-for-power-bi-card-and-kpi-visuals-going-beyond-tables-and-matrices</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1529,6 +1539,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/exporting-power-bi-reports-to-powerpoint-for-stakeholders</loc>
     <lastmod>2026-07-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/exporting-powerpoint-data-slides-as-svg-files-for-crisp-resizable-charts</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -2494,6 +2509,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/presenting-data-analysis-results-in-powerpoint</loc>
     <lastmod>2026-07-14</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/preventing-a-flash-of-the-wrong-theme-on-load-in-your-react-blogs-dark-light-toggle</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
