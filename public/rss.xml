@@ -5,6 +5,34 @@
   <link>https://blog-website-navy-one.vercel.app</link>
   <description>Notes on data analysis, dashboards, and the tools behind them.</description>
   <item>
+    <title>Excel&apos;s Inquire Add-In: Mapping Workbook Relationships Before You Hand Off a Report</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/excels-inquire-add-in-mapping-workbook-relationships-before-you-hand-off-a-report</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/excels-inquire-add-in-mapping-workbook-relationships-before-you-hand-off-a-report</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>A free add-in buried in Excel&apos;s COM add-ins list draws a visual map of how every sheet, named range, and external link in a workbook actually connects, instead of leaving you to trace it cell by cell.</description>
+  </item>
+  <item>
+    <title>Native CSS Nesting: Writing Scoped Styles Without Sass in Your Vite + React Blog</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/native-css-nesting-writing-scoped-styles-without-sass-in-your-vite-react-blog</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/native-css-nesting-writing-scoped-styles-without-sass-in-your-vite-react-blog</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>Modern browsers now nest selectors the way Sass always did, which means the one custom CSS file a Tailwind-based blog still needs doesn&apos;t require a preprocessor anymore.</description>
+  </item>
+  <item>
+    <title>Power BI Workspace Roles: What Admin, Member, Contributor, and Viewer Can Actually Do</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/power-bi-workspace-roles-what-admin-member-contributor-and-viewer-can-actually-do</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/power-bi-workspace-roles-what-admin-member-contributor-and-viewer-can-actually-do</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>The four workspace roles in Power BI look like a simple permissions ladder, but the gaps between them trip up almost every team the first time someone can&apos;t do something they assumed they could.</description>
+  </item>
+  <item>
+    <title>PowerPoint&apos;s Summary Zoom: Building a Clickable Home Slide for a Multi-Section Data Deck</title>
+    <link>https://blog-website-navy-one.vercel.app/blog/powerpoints-summary-zoom-building-a-clickable-home-slide-for-a-multi-section-data-deck</link>
+    <guid>https://blog-website-navy-one.vercel.app/blog/powerpoints-summary-zoom-building-a-clickable-home-slide-for-a-multi-section-data-deck</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    <description>Insert &gt; Zoom &gt; Summary Zoom scans your deck&apos;s existing sections and builds a navigable menu slide automatically, instead of you placing thumbnails or hyperlinks for every section by hand.</description>
+  </item>
+  <item>
     <title>Assigning Excel Macros to a Button, the Ribbon, or a Keyboard Shortcut (So You Don&apos;t Have to Open the VBA Editor)</title>
     <link>https://blog-website-navy-one.vercel.app/blog/assigning-excel-macros-to-a-button-the-ribbon-or-a-keyboard-shortcut</link>
     <guid>https://blog-website-navy-one.vercel.app/blog/assigning-excel-macros-to-a-button-the-ribbon-or-a-keyboard-shortcut</guid>

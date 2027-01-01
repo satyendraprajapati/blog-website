@@ -1412,6 +1412,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/excels-inquire-add-in-mapping-workbook-relationships-before-you-hand-off-a-report</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/excels-insert-data-from-picture-turning-a-photo-of-a-printed-table-into-editable-data</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.7</priority>
@@ -1872,6 +1877,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/native-css-nesting-writing-scoped-styles-without-sass-in-your-vite-react-blog</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/object-level-security-ols-in-power-bi-hiding-sensitive-columns-and-tables-by-role</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.7</priority>
@@ -2222,6 +2232,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-workspace-roles-what-admin-member-contributor-and-viewer-can-actually-do</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/power-bi-workspaces-and-apps-sharing-reports-without-sharing-the-file</loc>
     <lastmod>2026-07-31</lastmod>
     <priority>0.7</priority>
@@ -2489,6 +2504,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/powerpoints-replace-fonts-feature-swapping-a-data-decks-font-family-in-one-click</loc>
     <lastmod>2026-10-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/powerpoints-summary-zoom-building-a-clickable-home-slide-for-a-multi-section-data-deck</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
