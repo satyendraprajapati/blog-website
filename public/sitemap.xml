@@ -552,6 +552,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/building-a-raci-matrix-in-excel-for-data-analytics-projects</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/building-a-radar-spider-chart-natively-in-powerpoint-to-compare-multiple-metrics-at-once</loc>
     <lastmod>2026-10-01</lastmod>
     <priority>0.7</priority>
@@ -832,6 +837,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/css-custom-properties-design-tokens-your-javascript-and-charts-can-actually-read</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/css-grid-vs-flexbox-building-a-responsive-data-dashboard-layout-for-analysts-new-to-web-dev</loc>
     <lastmod>2026-11-16</lastmod>
     <priority>0.7</priority>
@@ -979,6 +989,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/dax-keepfilters-adding-a-filter-without-overwriting-whats-already-there</loc>
     <lastmod>2026-09-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/dax-logical-functions-and-or-not-and-in-explained-for-power-bi-measures</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1714,6 +1729,11 @@
   <url>
     <loc>https://blog-website-navy-one.vercel.app/blog/handling-missing-data-a-practical-checklist</loc>
     <lastmod>2026-07-25</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://blog-website-navy-one.vercel.app/blog/handling-qa-and-pushback-during-a-data-presentation-without-losing-credibility</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
